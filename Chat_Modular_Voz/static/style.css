@@ -1,0 +1,48 @@
+body { background-color: #f8f9fa; }
+        .chat-container {
+            max-width: 700px;
+            margin: 50px auto;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            padding: 20px;
+        }
+        .message {
+            padding: 10px 15px;
+            border-radius: 20px;
+            margin-bottom: 10px;
+            max-width: 80%;
+            position: relative;
+        }
+        .user-msg { background-color: #0d6efd; color: white; align-self: flex-end; }
+        .bot-msg { background-color: #e9ecef; color: black; align-self: flex-start; }
+        .chat-box { display: flex; flex-direction: column; }
+
+        /* Loader */
+        .loader {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #0d6efd;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            animation: spin 1s linear infinite;
+            display: inline-block;
+            margin-left: 10px;
+        }
+        @keyframes spin { 0% { transform: rotate(0deg);} 100% { transform: rotate(360deg);} }
+
+        /* Audio playing animation */
+        .audio-playing::after {
+            content: '';
+            display: inline-block;
+            width: 15px; height: 15px;
+            border-radius: 50%;
+            background: #9d0dfdff;
+            animation: pulse 0.8s infinite;
+            margin-left: 10px;
+        }
+        @keyframes pulse {
+            0% { transform: scale(0.8); opacity: 0.6; }
+            50% { transform: scale(1.2); opacity: 1; }
+            100% { transform: scale(0.8); opacity: 0.6; }
+        }
